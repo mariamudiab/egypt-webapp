@@ -16,6 +16,8 @@ body{
 h1,p{
     text-align: center;
     margin: auto;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: rgb(27, 44, 141);
 }
 label{
     display: inline;
